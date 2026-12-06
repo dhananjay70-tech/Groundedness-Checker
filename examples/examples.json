@@ -1,0 +1,23 @@
+[
+  {
+    "name": "example_1_supported",
+    "reference": "Our support team operates Monday to Friday, from 9 AM to 6 PM.",
+    "answer": "Our support team operates from Monday to Friday.",
+    "expected_overall_verdict": "supported",
+    "expected_claim_verdicts": ["supported"]
+  },
+  {
+    "name": "example_2_unsupported",
+    "reference": "Customers can return unused products within 30 days.",
+    "answer": "Customers can return products within 90 days.",
+    "expected_overall_verdict": "unsupported",
+    "expected_claim_verdicts": ["unsupported"]
+  },
+  {
+    "name": "example_3_partially_supported",
+    "reference": "Customers can return unused products within 30 days.",
+    "answer": "Customers can return unused products within 30 days and receive a full refund.",
+    "expected_overall_verdict": "partially_supported",
+    "expected_claim_verdicts": ["supported", "unsupported"]
+  }
+]
